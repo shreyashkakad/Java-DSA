@@ -1,0 +1,12 @@
+.idea/
+*.iml
+
+out/
+*.class
+
+target/
+build/
+.gradle/
+
+.DS_Store
+Thumbs.db
